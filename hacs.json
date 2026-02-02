@@ -1,0 +1,5 @@
+{
+  "name": "S3 EC2 role",
+  "homeassistant": "2025.5.0",
+  "render_readme": true
+}
